@@ -2,7 +2,7 @@
 
 earthBnB, a airbnb clone, is a consumer application designed for users to be able to book, host, and review homes to rent on a short-term basis.
 
-### 1. Hosting on Heroku (11/13/2022)
+### 1. Hosting on Render (11/13/2022)
 
 ### 2. New account creation, login, and guest/demo login (11/13/2022, ~2 days)
   + Users can sign up, sign in, log out
